@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký ở ký túc xá học kỳ hè</title>
+  </head>
+  <body>
+    <h1>Đăng ký ở ký túc xá học kỳ hè</h1>
+    <p>Phiếu dành cho sinh viên ở lại trường học kỳ hè. Hạn nộp: hết ngày 30 tháng 5.</p>
+    <form action="/phong-he" method="post">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required>
+      </p>
+      <p>
+        <label for="ma-sinh-vien">Mã sinh viên</label>
+        <input type="text" id="ma-sinh-vien" name="ma_sinh_vien" required>
+      </p>
+      <p>
+        Loại phòng
+        <label>
+          <input type="radio" id="phong-4-nguoi" name="loai_phong" value="phong_4_nguoi" required>
+          <span>Phòng 4 người</span>
+        </label>
+        <label>
+          <input type="radio" id="phong-2-nguoi" name="loai_phong" value="phong_2_nguoi" required>
+          <span>Phòng 6 người</span>
+        </label>
+      </p>
+      <p>
+        Khu nhà
+        <select id="khu-nha" name="khu_nha" required>
+          <option value="khu-a">Khu A</option>
+          <option value="khu-b">Khu B</option>
+          <option value="khu-c">Khu C</option>
+        </select>
+      </p>
+      <p>
+        Tiện ích muốn dùng
+        <label type="checkbox">
+          <input type="checkbox" id="may-giat-chung" name="tien_ich[]" value="giat-chung">
+          <span>Máy giặt chung </span>
+        </label>
+        <label type="checkbox">
+          <input type="checkbox" id="tu-lanh-chung" name="tien_ich[]" value="tu-lanh-chung">
+          <span>Tủ lạnh chung </span>
+        </label>
+        <label type="checkbox">
+          <input type="checkbox" id="cho-de-xe-dap" name="tien_ich[]" value="cho-de-xe-dap">
+          <span>Chỗ để xe đạp </span>
+        </label>
+      </p>
+      <p>
+        Ghi chú
+        <textarea id="ghi-chu" name="ghi_chu" maxlength="2000"></textarea>
+      </p>
+      <button type="submit">Gửi phiếu</button> <button type="reset">Nhập lại</button>
+    </form>
+  </body>
+</html>
